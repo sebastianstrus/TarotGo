@@ -22,10 +22,6 @@ struct DestinyMatrixView: View {
     
     private static let isIPad: Bool = UIDevice.current.userInterfaceIdiom == .pad
 
-    private var isAnyDestinationActive: Bool {
-        navigateToDestinyMatrix || navigateToCoupleDestiny || navigateToHistory || navigateToLearn || navigateToSettings
-    }
-
     var body: some View {
         NavigationStack {
             ZStack {
@@ -94,12 +90,6 @@ struct DestinyMatrixView: View {
             }
             .navigationDestination(isPresented: $navigateToLearn) {
                 LearnDestinyMatrixView()
-            }
-            .toolbar(appViewModel.tabBarVisibility, for: .tabBar)
-            .onChange(of: isAnyDestinationActive) { _, isActive in
-                withAnimation(.easeInOut(duration: 0.25)) {
-                    appViewModel.tabBarVisibility = isActive ? .hidden : .visible
-                }
             }
             .onReceive(appViewModel.$shouldDismissToRoot) { shouldDismiss in
                 if shouldDismiss {

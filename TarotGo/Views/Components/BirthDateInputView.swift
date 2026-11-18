@@ -12,14 +12,13 @@ struct BirthDateInputView: View {
     let onSave: (Date) -> Void
     
     @State private var selectedDate: Date
-    @State private var showZodiacInfo: Bool = false
     
     init(isPresented: Binding<Bool>, onSave: @escaping (Date) -> Void) {
         self._isPresented = isPresented
         self.onSave = onSave
         
         // Initialize with saved birth date if available, otherwise use a default date (25 years ago)
-        if let savedDate = AstrologyService.shared.userBirthDate {
+        if let savedDate = BirthDateStore.shared.userBirthDate {
             _selectedDate = State(initialValue: savedDate)
         } else {
             let defaultDate = Calendar.current.date(byAdding: .year, value: -25, to: Date()) ?? Date()
@@ -27,12 +26,8 @@ struct BirthDateInputView: View {
         }
     }
     
-    private var zodiacSign: ZodiacSign {
-        AstrologyService.shared.zodiacSign(from: selectedDate)
-    }
-    
     private var lifePathNumber: Int {
-        AstrologyService.shared.lifePathNumber(from: selectedDate)
+        BirthDateStore.shared.lifePathNumber(from: selectedDate)
     }
     
     var body: some View {
@@ -93,28 +88,9 @@ struct BirthDateInputView: View {
                         )
                         .padding(.horizontal)
                         
-                        // Astrological Info Preview
+                        // Numerology preview
                         VStack(spacing: 12) {
                             HStack(spacing: 20) {
-                                // Zodiac Sign
-                                VStack(spacing: 8) {
-                                    Text(zodiacSign.symbol)
-                                        .font(.system(size: 40))
-                                    
-                                    Text(zodiacSign.name)
-                                        .font(.system(size: 14, weight: .medium))
-                                        .foregroundColor(AppTheme.gold)
-                                    
-                                    Text(L10n.birthDateInputZodiacSign)
-                                        .font(.system(size: 11, weight: .light))
-                                        .foregroundColor(AppTheme.textSecondary)
-                                }
-                                .frame(maxWidth: .infinity)
-                                
-                                Divider()
-                                    .frame(height: 60)
-                                    .background(AppTheme.gold.opacity(0.3))
-                                
                                 // Life Path Number
                                 VStack(spacing: 8) {
                                     Text("\(lifePathNumber)")
@@ -188,7 +164,7 @@ struct BirthDateInputView: View {
         HapticService.shared.impact(.medium)
         SoundService.shared.play(.click, volume: 0.6)
         
-        AstrologyService.shared.userBirthDate = selectedDate
+        BirthDateStore.shared.userBirthDate = selectedDate
         onSave(selectedDate)
         isPresented = false
     }

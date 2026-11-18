@@ -9,20 +9,12 @@ import AVFoundation
 import Foundation
 import Combine
 
-enum SoundEffect: String {
-    case cardFlip = "card_flip"
-    case cardShuffle = "card_shuffle"
-    case cardDraw = "card_draw"
-    case ambientMystic = "ambient_mystic"
+enum SoundEffect: String, CaseIterable {
     case bellChime = "bell_chime"
-    case success = "success"
     case whoosh = "whoosh"
     case click = "click"
-    case fire = "fire"
     case magicButton = "magic_button"
-    case reverse = "reverse"
     case toggle = "toggle"
-    case magic = "magic"
     case generate = "generate"
     case galaxy = "galaxy"
 }
@@ -54,7 +46,7 @@ class SoundService: NSObject, ObservableObject {
     }
     
     func preloadSounds() {
-        for sound in [SoundEffect.cardFlip, .cardShuffle, .cardDraw, .bellChime, .success, .whoosh, .magicButton, .ambientMystic, .click, .fire, .reverse, .toggle, .magic, .generate, .galaxy] {
+        for sound in SoundEffect.allCases {
             preloadSound(sound)
         }
     }

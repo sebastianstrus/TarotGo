@@ -20,7 +20,7 @@ struct DestinyMatrixInputView: View {
     private let maxDate = Date()
     
     private var hasSavedBirthDate: Bool {
-        AstrologyService.shared.userBirthDate != nil
+        BirthDateStore.shared.userBirthDate != nil
     }
     
     var body: some View {
@@ -220,14 +220,14 @@ struct DestinyMatrixInputView: View {
         }
         .onAppear {
             // Load birth date from settings if available
-            if let savedBirthDate = AstrologyService.shared.userBirthDate {
+            if let savedBirthDate = BirthDateStore.shared.userBirthDate {
                 birthDate = savedBirthDate
             }
         }
         .onChange(of: calculateForOther) { _, newValue in
             HapticService.shared.impact(.light)
             // Reset to saved date when toggling off, or to current date when toggling on
-            if !newValue, let savedBirthDate = AstrologyService.shared.userBirthDate {
+            if !newValue, let savedBirthDate = BirthDateStore.shared.userBirthDate {
                 birthDate = savedBirthDate
             }
         }
@@ -246,7 +246,7 @@ struct DestinyMatrixInputView: View {
 
         // Save birth date if this is for the user (not for someone else) and no saved date exists
         if !calculateForOther && !hasSavedBirthDate {
-            AstrologyService.shared.userBirthDate = birthDate
+            BirthDateStore.shared.userBirthDate = birthDate
         }
 
         // Calculate matrix immediately so it's ready when the ritual ends

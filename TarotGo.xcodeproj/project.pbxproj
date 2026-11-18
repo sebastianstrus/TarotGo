@@ -7,55 +7,17 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		7D2E54FB2FFE94CC00B3F6B0 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D2E54FA2FFE94CC00B3F6B0 /* WidgetKit.framework */; };
-		7D2E54FD2FFE94CC00B3F6B0 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D2E54FC2FFE94CC00B3F6B0 /* SwiftUI.framework */; };
-		7D2E55122FFE9A1700B3F6B0 /* DailyCardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D2E55112FFE981500B3F6B0 /* DailyCardStore.swift */; };
-		7D2E55132FFE9A1700B3F6B0 /* DailyCardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D2E55112FFE981500B3F6B0 /* DailyCardStore.swift */; };
 		7D3D86882F8EE3D70016DDF5 /* Vortex in Frameworks */ = {isa = PBXBuildFile; productRef = 7D3D86872F8EE3D70016DDF5 /* Vortex */; };
-		7D68C36B2FCC9ABA002480C5 /* SwiftTasksVision in Frameworks */ = {isa = PBXBuildFile; productRef = 7D68C36A2FCC9ABA002480C5 /* SwiftTasksVision */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		7D2E55092FFE94CD00B3F6B0 /* Embed Foundation Extensions */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 13;
-			files = (
-			);
-			name = "Embed Foundation Extensions";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7D974B033082C3E40044E251 /* Embed Watch Content */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
-			dstSubfolderSpec = 16;
-			files = (
-			);
-			name = "Embed Watch Content";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		7D2E54F82FFE94CC00B3F6B0 /* TarotGoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TarotGoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		7D2E54FA2FFE94CC00B3F6B0 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
-		7D2E54FC2FFE94CC00B3F6B0 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
-		7D2E550F2FFE970600B3F6B0 /* TarotGoWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TarotGoWidgetExtension.entitlements; sourceTree = "<group>"; };
-		7D2E55112FFE981500B3F6B0 /* DailyCardStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCardStore.swift; sourceTree = "<group>"; };
-		7D974AF83082C3E20044E251 /* TarotGoWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TarotGoWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		7DD5F5B32F8C142F00587129 /* TarotGo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TarotGo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		7D2E550C2FFE94CD00B3F6B0 /* Exceptions for "TarotGoWidget" folder in "TarotGoWidgetExtension" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 7D2E54F72FFE94CC00B3F6B0 /* TarotGoWidgetExtension */;
-		};
 		7D2E55152FFE9A7800B3F6B0 /* Exceptions for "TarotGo" folder in "TarotGo" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -63,34 +25,13 @@
 			);
 			target = 7DD5F5B22F8C142F00587129 /* TarotGo */;
 		};
-		7D2E55172FFEA15100B3F6B0 /* Exceptions for "TarotGo" folder in "TarotGoWidgetExtension" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Assets.xcassets,
-			);
-			target = 7D2E54F72FFE94CC00B3F6B0 /* TarotGoWidgetExtension */;
-		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		7D2E54FE2FFE94CC00B3F6B0 /* TarotGoWidget */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				7D2E550C2FFE94CD00B3F6B0 /* Exceptions for "TarotGoWidget" folder in "TarotGoWidgetExtension" target */,
-			);
-			path = TarotGoWidget;
-			sourceTree = "<group>";
-		};
-		7D974AF93082C3E20044E251 /* TarotGoWatch Watch App */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "TarotGoWatch Watch App";
-			sourceTree = "<group>";
-		};
 		7DD5F5B52F8C142F00587129 /* TarotGo */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				7D2E55152FFE9A7800B3F6B0 /* Exceptions for "TarotGo" folder in "TarotGo" target */,
-				7D2E55172FFEA15100B3F6B0 /* Exceptions for "TarotGo" folder in "TarotGoWidgetExtension" target */,
 			);
 			path = TarotGo;
 			sourceTree = "<group>";
@@ -98,61 +39,22 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		7D2E54F52FFE94CC00B3F6B0 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				7D2E54FD2FFE94CC00B3F6B0 /* SwiftUI.framework in Frameworks */,
-				7D2E54FB2FFE94CC00B3F6B0 /* WidgetKit.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7D974AF53082C3E20044E251 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		7DD5F5B02F8C142F00587129 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				7D3D86882F8EE3D70016DDF5 /* Vortex in Frameworks */,
-				7D68C36B2FCC9ABA002480C5 /* SwiftTasksVision in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		7D2E54F92FFE94CC00B3F6B0 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				7D2E54FA2FFE94CC00B3F6B0 /* WidgetKit.framework */,
-				7D2E54FC2FFE94CC00B3F6B0 /* SwiftUI.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		7D2E55102FFE981400B3F6B0 /* Shared */ = {
-			isa = PBXGroup;
-			children = (
-				7D2E55112FFE981500B3F6B0 /* DailyCardStore.swift */,
-			);
-			path = Shared;
-			sourceTree = "<group>";
-		};
 		7DD5F5AA2F8C142F00587129 = {
 			isa = PBXGroup;
 			children = (
-				7D2E550F2FFE970600B3F6B0 /* TarotGoWidgetExtension.entitlements */,
 				7DD5F5B52F8C142F00587129 /* TarotGo */,
-				7D2E54FE2FFE94CC00B3F6B0 /* TarotGoWidget */,
-				7D974AF93082C3E20044E251 /* TarotGoWatch Watch App */,
-				7D2E54F92FFE94CC00B3F6B0 /* Frameworks */,
 				7DD5F5B42F8C142F00587129 /* Products */,
-				7D2E55102FFE981400B3F6B0 /* Shared */,
 			);
 			sourceTree = "<group>";
 		};
@@ -160,8 +62,6 @@
 			isa = PBXGroup;
 			children = (
 				7DD5F5B32F8C142F00587129 /* TarotGo.app */,
-				7D2E54F82FFE94CC00B3F6B0 /* TarotGoWidgetExtension.appex */,
-				7D974AF83082C3E20044E251 /* TarotGoWatch Watch App.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -169,50 +69,6 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		7D2E54F72FFE94CC00B3F6B0 /* TarotGoWidgetExtension */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 7D2E550D2FFE94CD00B3F6B0 /* Build configuration list for PBXNativeTarget "TarotGoWidgetExtension" */;
-			buildPhases = (
-				7D2E54F42FFE94CC00B3F6B0 /* Sources */,
-				7D2E54F52FFE94CC00B3F6B0 /* Frameworks */,
-				7D2E54F62FFE94CC00B3F6B0 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				7D2E54FE2FFE94CC00B3F6B0 /* TarotGoWidget */,
-			);
-			name = TarotGoWidgetExtension;
-			packageProductDependencies = (
-			);
-			productName = TarotGoWidgetExtension;
-			productReference = 7D2E54F82FFE94CC00B3F6B0 /* TarotGoWidgetExtension.appex */;
-			productType = "com.apple.product-type.app-extension";
-		};
-		7D974AF73082C3E20044E251 /* TarotGoWatch Watch App */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 7D974B063082C3E40044E251 /* Build configuration list for PBXNativeTarget "TarotGoWatch Watch App" */;
-			buildPhases = (
-				7D974AF43082C3E20044E251 /* Sources */,
-				7D974AF53082C3E20044E251 /* Frameworks */,
-				7D974AF63082C3E20044E251 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				7D974AF93082C3E20044E251 /* TarotGoWatch Watch App */,
-			);
-			name = "TarotGoWatch Watch App";
-			packageProductDependencies = (
-			);
-			productName = "TarotGoWatch Watch App";
-			productReference = 7D974AF83082C3E20044E251 /* TarotGoWatch Watch App.app */;
-			productType = "com.apple.product-type.application";
-		};
 		7DD5F5B22F8C142F00587129 /* TarotGo */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7DD5F5BE2F8C143100587129 /* Build configuration list for PBXNativeTarget "TarotGo" */;
@@ -220,9 +76,6 @@
 				7DD5F5AF2F8C142F00587129 /* Sources */,
 				7DD5F5B02F8C142F00587129 /* Frameworks */,
 				7DD5F5B12F8C142F00587129 /* Resources */,
-				7D7027082FF6969200AFB5AE /* Fix MediaPipe Frameworks */,
-				7D2E55092FFE94CD00B3F6B0 /* Embed Foundation Extensions */,
-				7D974B033082C3E40044E251 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
@@ -234,7 +87,6 @@
 			name = TarotGo;
 			packageProductDependencies = (
 				7D3D86872F8EE3D70016DDF5 /* Vortex */,
-				7D68C36A2FCC9ABA002480C5 /* SwiftTasksVision */,
 			);
 			productName = TarotGo;
 			productReference = 7DD5F5B32F8C142F00587129 /* TarotGo.app */;
@@ -250,12 +102,6 @@
 				LastSwiftUpdateCheck = 2720;
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
-					7D2E54F72FFE94CC00B3F6B0 = {
-						CreatedOnToolsVersion = 26.5;
-					};
-					7D974AF73082C3E20044E251 = {
-						CreatedOnToolsVersion = 27.2;
-					};
 					7DD5F5B22F8C142F00587129 = {
 						CreatedOnToolsVersion = 26.3;
 					};
@@ -282,7 +128,6 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				7D3D86862F8EE3D70016DDF5 /* XCRemoteSwiftPackageReference "Vortex" */,
-				7DA1B2C32FCC9ABA00248101 /* XCLocalSwiftPackageReference "Vendor/SwiftTasksVision" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 7DD5F5B42F8C142F00587129 /* Products */;
@@ -290,27 +135,11 @@
 			projectRoot = "";
 			targets = (
 				7DD5F5B22F8C142F00587129 /* TarotGo */,
-				7D2E54F72FFE94CC00B3F6B0 /* TarotGoWidgetExtension */,
-				7D974AF73082C3E20044E251 /* TarotGoWatch Watch App */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		7D2E54F62FFE94CC00B3F6B0 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7D974AF63082C3E20044E251 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		7DD5F5B12F8C142F00587129 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -321,184 +150,19 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		7D7027082FF6969200AFB5AE /* Fix MediaPipe Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			name = "Fix MediaPipe Frameworks";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\n#!/bin/bash\nset -e\n\nFRAMEWORKS_DIR=\"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}\"\n[ -d \"${FRAMEWORKS_DIR}\" ] || exit 0\n\nfor FRAMEWORK in MediaPipeTasksVision MediaPipeCommonGraphLibraries MediaPipeTasksCommon; do\n    FRAMEWORK_PATH=\"${FRAMEWORKS_DIR}/${FRAMEWORK}.framework\"\n    PLIST_PATH=\"${FRAMEWORK_PATH}/Info.plist\"\n    [ -f \"${PLIST_PATH}\" ] || continue\n\n    echo \"Patching ${FRAMEWORK}.framework/Info.plist\"\n\n    /usr/libexec/PlistBuddy -c \"Delete :XCFrameworkFormatVersion\" \"${PLIST_PATH}\" 2>/dev/null || true\n    /usr/libexec/PlistBuddy -c \"Delete :AvailableLibraries\" \"${PLIST_PATH}\" 2>/dev/null || true\n\n    /usr/libexec/PlistBuddy -c \"Set :CFBundlePackageType FMWK\" \"${PLIST_PATH}\" 2>/dev/null || \\\n        /usr/libexec/PlistBuddy -c \"Add :CFBundlePackageType string FMWK\" \"${PLIST_PATH}\"\n\n    /usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString 1.0\" \"${PLIST_PATH}\" 2>/dev/null || \\\n        /usr/libexec/PlistBuddy -c \"Add :CFBundleShortVersionString string 1.0\" \"${PLIST_PATH}\"\n\n    /usr/libexec/PlistBuddy -c \"Set :CFBundleVersion 1\" \"${PLIST_PATH}\" 2>/dev/null || \\\n        /usr/libexec/PlistBuddy -c \"Add :CFBundleVersion string 1\" \"${PLIST_PATH}\"\n\n    /usr/libexec/PlistBuddy -c \"Set :MinimumOSVersion ${IPHONEOS_DEPLOYMENT_TARGET}\" \"${PLIST_PATH}\" 2>/dev/null || \\\n        /usr/libexec/PlistBuddy -c \"Add :MinimumOSVersion string ${IPHONEOS_DEPLOYMENT_TARGET}\" \"${PLIST_PATH}\"\n\n    if [ -n \"${EXPANDED_CODE_SIGN_IDENTITY:-}\" ] && [ \"${EXPANDED_CODE_SIGN_IDENTITY}\" != \"-\" ]; then\n        codesign --force --sign \"${EXPANDED_CODE_SIGN_IDENTITY}\" \\\n            --preserve-metadata=identifier,entitlements,flags \"${FRAMEWORK_PATH}\"\n    fi\ndone\n";
-		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		7D2E54F42FFE94CC00B3F6B0 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				7D2E55132FFE9A1700B3F6B0 /* DailyCardStore.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7D974AF43082C3E20044E251 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		7DD5F5AF2F8C142F00587129 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7D2E55122FFE9A1700B3F6B0 /* DailyCardStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		7D2E550A2FFE94CD00B3F6B0 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
-				CODE_SIGN_ENTITLEMENTS = TarotGoWidgetExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4SL936GBZY;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = TarotGoWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = TarotGoWidget;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.3.2;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sebastianstrus.TarotGo.TarotGoWidget;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		7D2E550B2FFE94CD00B3F6B0 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
-				CODE_SIGN_ENTITLEMENTS = TarotGoWidgetExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4SL936GBZY;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = TarotGoWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = TarotGoWidget;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.3.2;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sebastianstrus.TarotGo.TarotGoWidget;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		7D974B043082C3E40044E251 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4SL936GBZY;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = TarotGo;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.sebastianstrus.TarotGo;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.3.2;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sebastianstrus.TarotGo.watchkitapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = watchos;
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 26.0;
-			};
-			name = Debug;
-		};
-		7D974B053082C3E40044E251 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4SL936GBZY;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = TarotGo;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.sebastianstrus.TarotGo;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.3.2;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sebastianstrus.TarotGo.watchkitapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = watchos;
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 26.0;
-			};
-			name = Release;
-		};
 		7DD5F5BC2F8C143100587129 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -637,8 +301,6 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TarotGo/Info.plist;
-				INFOPLIST_KEY_NSCameraUsageDescription = "TarotGo needs access to your camera to display tarot cards in your physical environment using Augmented Reality.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We use your location to show you which Tarot cards are trending in your city for the Global Vibe Check.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -679,8 +341,6 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TarotGo/Info.plist;
-				INFOPLIST_KEY_NSCameraUsageDescription = "TarotGo needs access to your camera to display tarot cards in your physical environment using Augmented Reality.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We use your location to show you which Tarot cards are trending in your city for the Global Vibe Check.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -711,24 +371,6 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		7D2E550D2FFE94CD00B3F6B0 /* Build configuration list for PBXNativeTarget "TarotGoWidgetExtension" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				7D2E550A2FFE94CD00B3F6B0 /* Debug */,
-				7D2E550B2FFE94CD00B3F6B0 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		7D974B063082C3E40044E251 /* Build configuration list for PBXNativeTarget "TarotGoWatch Watch App" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				7D974B043082C3E40044E251 /* Debug */,
-				7D974B053082C3E40044E251 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		7DD5F5AE2F8C142F00587129 /* Build configuration list for PBXProject "TarotGo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -750,10 +392,6 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		7DA1B2C32FCC9ABA00248101 /* XCLocalSwiftPackageReference "Vendor/SwiftTasksVision" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = Vendor/SwiftTasksVision;
-		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -772,11 +410,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 7D3D86862F8EE3D70016DDF5 /* XCRemoteSwiftPackageReference "Vortex" */;
 			productName = Vortex;
-		};
-		7D68C36A2FCC9ABA002480C5 /* SwiftTasksVision */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 7DA1B2C32FCC9ABA00248101 /* XCLocalSwiftPackageReference "Vendor/SwiftTasksVision" */;
-			productName = SwiftTasksVision;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

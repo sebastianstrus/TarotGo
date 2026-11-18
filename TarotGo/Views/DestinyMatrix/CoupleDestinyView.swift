@@ -20,7 +20,7 @@ struct CoupleDestinyView: View {
     private let maxDate = Date()
 
     private var hasSavedBirthDate: Bool {
-        AstrologyService.shared.userBirthDate != nil
+        BirthDateStore.shared.userBirthDate != nil
     }
 
     var body: some View {
@@ -63,13 +63,13 @@ struct CoupleDestinyView: View {
             }
         }
         .onAppear {
-            if let saved = AstrologyService.shared.userBirthDate {
+            if let saved = BirthDateStore.shared.userBirthDate {
                 birthDateA = saved
             }
         }
         .onChange(of: useSavedDateForA) { _, newValue in
             HapticService.shared.impact(.light)
-            if newValue, let saved = AstrologyService.shared.userBirthDate {
+            if newValue, let saved = BirthDateStore.shared.userBirthDate {
                 birthDateA = saved
             }
         }
@@ -292,7 +292,7 @@ struct CoupleDestinyView: View {
         // If the user has no saved birth date and they used Partner A as themselves,
         // save it for them.
         if !hasSavedBirthDate {
-            AstrologyService.shared.userBirthDate = birthDateA
+            BirthDateStore.shared.userBirthDate = birthDateA
         }
 
         calculatedMatrix = CoupleMatrixCalculator.shared.calculate(

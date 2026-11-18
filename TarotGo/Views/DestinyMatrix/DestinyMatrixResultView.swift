@@ -280,9 +280,9 @@ struct CardsGridTabView: View {
         ScrollView {
             LazyVGrid(columns: columns, spacing: 20) {
                 ForEach(uniqueCards, id: \.id) { card in
-                    NavigationLink(destination: CardDetailView(card: card)) {
+                    NavigationLink(destination: ArcanaDetailView(card: card)) {
                         VStack(spacing: 8) {
-                            CardView(card: card, showFront: true)
+                            CardView(card: card)
                                 .aspectRatio(AppTheme.cardAspectRatio, contentMode: .fit)
                             
                             Text(card.localizedName)
@@ -355,9 +355,9 @@ struct YearEnergyDetailCard: View {
                 Divider()
                     .background(AppTheme.gold.opacity(0.3))
                 
-                NavigationLink(destination: CardDetailView(card: card)) {
+                NavigationLink(destination: ArcanaDetailView(card: card)) {
                     HStack(spacing: 16) {
-                        CardView(card: card, showFront: true)
+                        CardView(card: card)
                             .frame(width: 80)
                             .aspectRatio(AppTheme.cardAspectRatio, contentMode: .fit)
                         
@@ -442,9 +442,9 @@ struct PositionDetailCard: View {
                 Divider()
                     .background(AppTheme.gold.opacity(0.3))
                 
-                NavigationLink(destination: CardDetailView(card: card)) {
+                NavigationLink(destination: ArcanaDetailView(card: card)) {
                     HStack(spacing: 16) {
-                        CardView(card: card, showFront: true)
+                        CardView(card: card)
                             .frame(width: 80)
                             .aspectRatio(AppTheme.cardAspectRatio, contentMode: .fit)
                         
@@ -543,7 +543,7 @@ struct CardLinkView: View {
     
     var body: some View {
         HStack(spacing: 20) {
-            CardView(card: card, showFront: true)
+            CardView(card: card)
                 .frame(width: 100)
                 .aspectRatio(AppTheme.cardAspectRatio, contentMode: .fit)
                 .shadow(color: AppTheme.gold.opacity(0.2), radius: 10, x: 0, y: 5)
@@ -671,9 +671,9 @@ struct CurrentYearCard: View {
                 Divider()
                     .background(AppTheme.gold.opacity(0.3))
                 
-                NavigationLink(destination: CardDetailView(card: card)) {
+                NavigationLink(destination: ArcanaDetailView(card: card)) {
                     HStack(spacing: 12) {
-                        CardView(card: card, showFront: true)
+                        CardView(card: card)
                             .frame(width: 60)
                             .aspectRatio(AppTheme.cardAspectRatio, contentMode: .fit)
                         
@@ -749,9 +749,9 @@ struct YearDetailCard: View {
                 Divider()
                     .background(AppTheme.gold.opacity(0.3))
                 
-                NavigationLink(destination: CardDetailView(card: card)) {
+                NavigationLink(destination: ArcanaDetailView(card: card)) {
                     HStack(spacing: 12) {
-                        CardView(card: card, showFront: true)
+                        CardView(card: card)
                             .frame(width: 60)
                             .aspectRatio(AppTheme.cardAspectRatio, contentMode: .fit)
                         
@@ -950,7 +950,7 @@ struct PositionDetailView: View {
                             .textCase(.uppercase)
                             .tracking(1)
                         
-                        NavigationLink(destination: CardDetailView(card: card)) {
+                        NavigationLink(destination: ArcanaDetailView(card: card)) {
                             CardLinkView(card: card)
                         }
                         .buttonStyle(PlainButtonStyle())

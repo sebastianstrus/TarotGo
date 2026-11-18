@@ -41,8 +41,7 @@ final class ReviewService {
         }
     }
 
-    /// Call this after the user completes a meaningful action (a tarot reading,
-    /// a palm reading, a destiny matrix result, etc.). Safe to call repeatedly —
+    /// Call this after the user completes a meaningful action (e.g. a destiny matrix result). Safe to call repeatedly —
     /// the prompt is gated internally.
     func recordSignificantEvent() {
         let defaults = UserDefaults.standard
