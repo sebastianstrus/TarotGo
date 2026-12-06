@@ -13,7 +13,7 @@ struct PaywallView: View {
     @Environment(\.openURL) private var openURL
     @StateObject private var subscriptionService = SubscriptionService.shared
 
-    private let privacyPolicyURL = URL(string: "https://egypsy.com/privacy.html")!
+    private let privacyPolicyURL = URL(string: "https://sebastianstrus.com/documents/egypsy/privacy-privacy.html")!
     private let termsOfUseURL = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula")!
 
     @State private var selectedProductID: String = SubscriptionProduct.yearly.rawValue

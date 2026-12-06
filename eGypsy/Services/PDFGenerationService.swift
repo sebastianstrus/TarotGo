@@ -599,7 +599,7 @@ class PDFGenerationService {
             )
             yPosition += 5
             yPosition = drawText(
-                "https://apps.apple.com/app/id6762875158",
+                "https://apps.apple.com/app/id6843481732",
                 at: CGPoint(x: margin, y: yPosition),
                 width: contentWidth,
                 font: .systemFont(ofSize: 13, weight: .light),
@@ -980,7 +980,7 @@ class PDFGenerationService {
             )
             yPosition += 5
             yPosition = drawText(
-                "https://apps.apple.com/app/id6762875158",
+                "https://apps.apple.com/app/id6843481732",
                 at: CGPoint(x: margin, y: yPosition),
                 width: contentWidth,
                 font: .systemFont(ofSize: 13, weight: .light),
@@ -2027,7 +2027,7 @@ class PDFGenerationService {
             )
             yPosition += 5
             yPosition = drawText(
-                "https://apps.apple.com/app/id6762875158",
+                "https://apps.apple.com/app/id6843481732",
                 at: CGPoint(x: margin, y: yPosition),
                 width: contentWidth,
                 font: .systemFont(ofSize: 13, weight: .light),
@@ -2893,7 +2893,7 @@ class PDFGenerationService {
             )
             yPosition += 5
             yPosition = drawText(
-                "https://apps.apple.com/app/id6762875158",
+                "https://apps.apple.com/app/id6843481732",
                 at: CGPoint(x: margin, y: yPosition),
                 width: contentWidth,
                 font: .systemFont(ofSize: 13, weight: .light),
@@ -3694,7 +3694,7 @@ class PDFGenerationService {
             )
             yPosition += 5
             yPosition = drawText(
-                "https://apps.apple.com/app/id6762875158",
+                "https://apps.apple.com/app/id6843481732",
                 at: CGPoint(x: margin, y: yPosition),
                 width: contentWidth,
                 font: .systemFont(ofSize: 13, weight: .light),

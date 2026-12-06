@@ -433,7 +433,7 @@ struct SettingsView: View {
                 // Legal Section - Privacy Policy
                 Section {
                     Button {
-                        openURL("https://egypsy.com/privacy.html")
+                        openURL("https://sebastianstrus.com/documents/egypsy/privacy-privacy.html")
                     } label: {
                         HStack {
                             Text(L10n.settingsPrivacyPolicy)

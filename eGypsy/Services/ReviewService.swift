@@ -23,7 +23,7 @@ import StoreKit
 final class ReviewService {
     static let shared = ReviewService()
 
-    private let appStoreID = "6762875158"
+    private let appStoreID = "6843481732"
 
     private enum Keys {
         static let eventCount = "review.significantEventCount"
