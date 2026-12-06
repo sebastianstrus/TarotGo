@@ -1,6 +1,6 @@
 //
 //  DailyCardStore.swift
-//  TarotGo
+//  eGypsy
 //
 //  Shared between the main app and the widget extension.
 //  Stores the Card of the Day info in an App Group so the widget
@@ -22,10 +22,10 @@ struct DailyCardInfo: Codable, Equatable {
 }
 
 enum DailyCardStore {
-    static let appGroupID = "group.com.sebastianstrus.TarotGo"
+    static let appGroupID = "group.com.sebastianstrus.egypsy"
     static let userDefaultsKey = "dailyCardInfo"
     static let cardBackKey = "selectedCardBack"
-    static let widgetKind = "TarotGoWidget"
+    static let widgetKind = "EgypsyWidget"
 
     /// Default card back asset name. Must match `CardBackStyle.modern.rawValue`.
     static let defaultCardBackName = "ReversCard1"
