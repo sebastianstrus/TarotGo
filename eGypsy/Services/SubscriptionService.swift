@@ -10,8 +10,8 @@ import StoreKit
 import Combine
 
 enum SubscriptionProduct: String, CaseIterable {
-    case monthly = "egypsy.premium.month"
-    case yearly = "egypsy.premium.year"
+    case monthly = "com.sebastianstrus.egypsy.premium.month"
+    case yearly = "com.sebastianstrus.egypsy.premium.year"
 
     var id: String { rawValue }
 }
